@@ -6,7 +6,7 @@ Sistema full-stack que simula un **SIEM (Security Information and Event Manageme
 
 ---
 
-## 🚀 Tecnologías
+## Tecnologías
 
 ### Backend
 | Tecnología | Versión | Uso |
@@ -28,21 +28,21 @@ Sistema full-stack que simula un **SIEM (Security Information and Event Manageme
 
 ---
 
-## ⚙️ Funcionalidades
+## Funcionalidades
 
-- 📥 **Recepción de alertas** vía API REST con validación de campos
-- 🤖 **Clasificación automática** de severidad por palabras clave (fallback inteligente)
-- 💾 **Persistencia** en MongoDB Atlas
-- 📊 **Dashboard en tiempo real** con polling cada 3 segundos
-- 📈 **Gráfico de barras** por severidad (High / Medium / Low / Unknown)
-- 🔍 **Filtros** por severidad
-- 🗑️ **Eliminación** de alertas individuales
-- 📤 **Formulario** para enviar alertas desde el dashboard
-- 📄 **Paginación** en el endpoint de listado
+- **Recepción de alertas** vía API REST con validación de campos
+- **Clasificación automática** de severidad por palabras clave (fallback inteligente)
+- **Persistencia** en MongoDB Atlas
+- **Dashboard en tiempo real** con polling cada 3 segundos
+- **Gráfico de barras** por severidad (High / Medium / Low / Unknown)
+- **Filtros** por severidad
+- **Eliminación** de alertas individuales
+- **Formulario** para enviar alertas desde el dashboard
+- **Paginación** en el endpoint de listado
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### `POST /api/alerts`
 Crea una nueva alerta. La severidad se clasifica automáticamente.
@@ -132,7 +132,7 @@ Devuelve estadísticas agregadas por severidad.
 
 ---
 
-## 🤖 Clasificación automática
+## Clasificación automática
 
 El sistema clasifica la severidad de cada alerta analizando el mensaje:
 
